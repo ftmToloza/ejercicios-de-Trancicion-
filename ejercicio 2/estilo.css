@@ -1,0 +1,156 @@
+
+/*FELX*/
+.flex-container {
+    display: flex;
+    flex-direction: column;
+}
+.flex-container > div {
+  width: 50%;
+  height: 500px;
+  margin-left: 100px;
+  margin-bottom: 100px;
+  transition: width 4s;
+}
+
+/*OBJETOS*/
+.objeto-1 {
+    background: red;
+}
+.objeto-2 {
+    background: yellow; 
+}
+.objeto-3 {
+    background: blue;
+}
+.objeto-4 {
+    background: magenta;
+}
+.objeto-5 {
+    background: lime; 
+}
+.objeto-6 {
+    background: aqua; 
+}
+
+.oculto { 
+    display: block; 
+}
+
+/*HOVER'S*/
+.objeto-1:hover {
+    width: 100%;
+    transition-timing-function: ease-in-out;
+}
+.objeto-2:hover {
+    animation: shake-horizontal 0.8s ease-in-out 0s infinite;
+}
+.objeto-3:hover {
+    animation: shake-vertical 0.8s ease-in-out 0s infinite;
+}
+.objeto-4:hover {
+    animation: rotate-center 2s ease-in-out 0.5s forwards;
+}
+.objeto-5:hover {
+    animation: color-change 2s ease-in-out infinite;
+}
+.objeto-6:hover {
+    animation: screen-saver 4s ease-in-out infinite;
+}
+
+/*360*/
+.rotate-center {
+    animation: rotate-center 2s ease-in-out 0.5s forwards;
+}
+
+/*KEY FRAMES*/
+/*OBJETO 2*/
+@keyframes shake-horizontal {
+    0%, 100% {
+      transform: translateX(0);
+    }
+    25% {
+      transform: translateX(-10px);
+    }
+    50% {
+      transform: translateX(10px);
+    }
+    75% {
+      transform: translateX(-10px);
+    }
+}
+/*OBJETO 2*/
+@keyframes shake-vertical {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    25% {
+        transform: translateY(-10px);
+    }
+    50% {
+        transform: translateY(10px);
+    }
+    75% {
+        transform: translateY(-10px);
+    }
+}
+/*OBJETO 4*/
+@keyframes rotate-center {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+}
+/*OBJETO 5*/
+@keyframes color-change {
+    0%, 100% {
+        background-color: lime;
+    }
+    50% {
+        background-color: blue;
+    }
+}
+/*OBJETO 6*/
+@keyframes screen-saver {
+    0% {
+        background-color: aqua;
+        transform: translate(0, 0);
+    }
+    25% {
+        background-color: yellow;
+        transform: translate(20px, -20px);
+    }
+    50% {
+        background-color: green;
+        transform: translate(-20px, 20px);
+    }
+    75% {
+        background-color: blue;
+        transform: translate(20px, 20px);
+    }
+    100% {
+        background-color: aqua;
+        transform: translate(0, 0);
+    }
+}
+
+/*MEDIA QUERIS*/
+@media (max-width: 768px) {
+    body {
+        background: #000;
+    }
+    .oculto {
+        display: none;
+    } 
+    .objeto-1:hover {
+        width: 100%;
+        transition-timing-function: ease-in-out;
+    }
+    .objeto-3:hover {
+        animation: shake-vertical 0.8s ease-in-out 0s infinite;
+    }
+    .objeto-5:hover {
+        animation: color-change 2s ease-in-out infinite;
+    }
+}

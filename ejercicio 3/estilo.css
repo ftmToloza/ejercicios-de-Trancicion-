@@ -1,0 +1,73 @@
+
+/*FELX*/
+.flex-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-container > div {
+  width: 50%;
+  height: 500px;
+  margin-left: 100px;
+  margin-bottom: 100px;
+  transition: width 4s;
+}
+
+/*OBJETOS*/
+.objeto-1 {
+    background: red;
+}
+
+.objeto-2 {
+    background: yellow; 
+}
+.objeto-3 {
+    background: blue;
+}
+.objeto-4 {
+    background: magenta;
+}
+.objeto-5 {
+    background: lime; 
+}
+.objeto-6 {
+    background: aqua; 
+}
+
+.oculto { 
+    display: block; 
+}
+/*HOVER'S*/
+.objeto-1:hover {
+    width: 100%;
+    transition-timing-function: ease-in-out;
+}
+
+.objeto-4:hover {
+    animation: rotate-center 2s ease-in-out 0.5s forwards;
+}
+
+/*360*/
+.rotate-center {
+    animation: rotate-center 2s ease-in-out 0.5s forwards;
+}
+/*KEY FRAMES*/
+@keyframes rotate-center {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+}
+
+
+/*MEDIA QUERIS*/
+@media (max-width: 768px) {
+    body {
+        background: #000;
+    }
+    .oculto {
+        display: none;
+    } 
+}
